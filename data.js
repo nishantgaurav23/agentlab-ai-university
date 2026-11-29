@@ -35,7 +35,8 @@ window.AGENTLAB={
     "X003",
     "X005",
     "X034",
-    "X037"
+    "X037",
+    "UDC004"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -70,7 +71,8 @@ window.AGENTLAB={
     "A382",
     "A383",
     "A411",
-    "X008"
+    "X008",
+    "UDC011"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -110,7 +112,8 @@ window.AGENTLAB={
     "X040",
     "X063",
     "X064",
-    "X071"
+    "X071",
+    "UDC004"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -149,7 +152,9 @@ window.AGENTLAB={
     "X013",
     "X077",
     "X078",
-    "X079"
+    "X079",
+    "UDC004",
+    "UDC007"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -190,7 +195,10 @@ window.AGENTLAB={
     "X015",
     "X032",
     "X033",
-    "X036"
+    "X036",
+    "UDC001",
+    "UDC002",
+    "UDC005"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -223,7 +231,10 @@ window.AGENTLAB={
    "supplemental": [
     "X045",
     "A393",
-    "A394"
+    "A394",
+    "UDC001",
+    "UDC002",
+    "UDC005"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -265,7 +276,9 @@ window.AGENTLAB={
     "X028",
     "X029",
     "X030",
-    "X031"
+    "X031",
+    "UDC001",
+    "UDC005"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -309,7 +322,9 @@ window.AGENTLAB={
     "X068",
     "X069",
     "X086",
-    "L355"
+    "L355",
+    "UDC005",
+    "UDC006"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -340,7 +355,8 @@ window.AGENTLAB={
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
     "L352",
-    "A415"
+    "A415",
+    "UDC010"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -371,7 +387,8 @@ window.AGENTLAB={
    "prereq": "W09",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
-    "L352"
+    "L352",
+    "UDC010"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -409,7 +426,8 @@ window.AGENTLAB={
     "A410",
     "X085",
     "X090",
-    "X091"
+    "X091",
+    "UDC004"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -449,7 +467,8 @@ window.AGENTLAB={
     "X087",
     "X088",
     "X089",
-    "X093"
+    "X093",
+    "UDC004"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -478,7 +497,9 @@ window.AGENTLAB={
    "hours": 20,
    "prereq": "W12",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
-   "supplemental": [],
+   "supplemental": [
+    "UDC010"
+   ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
     "Tue (2h): derive or explain key concepts; read selected material",
@@ -511,7 +532,8 @@ window.AGENTLAB={
     "X017",
     "X019",
     "X021",
-    "X092"
+    "X092",
+    "UDC003"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -574,7 +596,9 @@ window.AGENTLAB={
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
     "L350",
-    "A408"
+    "A408",
+    "UDC009",
+    "UDC003"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -608,7 +632,8 @@ window.AGENTLAB={
     "L350",
     "A409",
     "A418",
-    "X011"
+    "X011",
+    "UDC003"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -676,7 +701,9 @@ window.AGENTLAB={
    "supplemental": [
     "A368",
     "A371",
-    "A406"
+    "A406",
+    "UDC002",
+    "UDC003"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -710,7 +737,9 @@ window.AGENTLAB={
     "A368",
     "A369",
     "A370",
-    "A407"
+    "A407",
+    "UDC008",
+    "UDC011"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -808,7 +837,10 @@ window.AGENTLAB={
     "X054",
     "X056",
     "X057",
-    "X070"
+    "X070",
+    "UDC001",
+    "UDC003",
+    "UDC009"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -874,7 +906,8 @@ window.AGENTLAB={
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
     "A373",
-    "A393"
+    "A393",
+    "UDC006"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -928,7 +961,10 @@ window.AGENTLAB={
     "X055",
     "X060",
     "X061",
-    "X099"
+    "X099",
+    "UDC001",
+    "UDC003",
+    "UDC009"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1000,7 +1036,8 @@ window.AGENTLAB={
     "A433",
     "X074",
     "X078",
-    "X079"
+    "X079",
+    "UDC007"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1029,7 +1066,8 @@ window.AGENTLAB={
    "prereq": "W27",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
-    "A367"
+    "A367",
+    "UDC007"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1058,7 +1096,8 @@ window.AGENTLAB={
    "prereq": "W28",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
-    "A367"
+    "A367",
+    "UDC007"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1088,7 +1127,8 @@ window.AGENTLAB={
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
     "A397",
-    "A430"
+    "A430",
+    "UDC007"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1245,7 +1285,8 @@ window.AGENTLAB={
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
     "L356",
-    "A427"
+    "A427",
+    "UDC010"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1306,7 +1347,8 @@ window.AGENTLAB={
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
     "L352",
-    "A428"
+    "A428",
+    "UDC010"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1424,7 +1466,9 @@ window.AGENTLAB={
    "hours": 20,
    "prereq": "W40",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
-   "supplemental": [],
+   "supplemental": [
+    "UDC008"
+   ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
     "Tue (2h): derive or explain key concepts; read selected material",
@@ -1454,7 +1498,10 @@ window.AGENTLAB={
    "prereq": "W41",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
-    "A370"
+    "A370",
+    "UDC008",
+    "UDC009",
+    "UDC014"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -1542,7 +1589,10 @@ window.AGENTLAB={
    "prereq": "W44",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
    "supplemental": [
-    "A377"
+    "A377",
+    "UDC002",
+    "UDC006",
+    "UDC012"
    ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
@@ -2080,7 +2130,9 @@ window.AGENTLAB={
    "hours": 20,
    "prereq": "W63",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
-   "supplemental": [],
+   "supplemental": [
+    "UDC011"
+   ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
     "Tue (2h): derive or explain key concepts; read selected material",
@@ -2215,7 +2267,9 @@ window.AGENTLAB={
    "hours": 20,
    "prereq": "W68",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
-   "supplemental": [],
+   "supplemental": [
+    "UDC014"
+   ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
     "Tue (2h): derive or explain key concepts; read selected material",
@@ -2242,7 +2296,11 @@ window.AGENTLAB={
    "hours": 20,
    "prereq": "W69",
    "research": "Record hypothesis, simpler baseline, controlled variables, results with uncertainty, failure cases and next decision.",
-   "supplemental": [],
+   "supplemental": [
+    "UDC012",
+    "UDC013",
+    "UDC014"
+   ],
    "daily": [
     "Mon (2h): first principles and selected lecture",
     "Tue (2h): derive or explain key concepts; read selected material",
@@ -6916,6 +6974,118 @@ window.AGENTLAB={
    ],
    "priority": "P0",
    "access": "Supplementary public reference; verify access, version and license"
+  },
+  "UDC001": {
+   "title": "AI Engineering with Claude",
+   "url": "https://www.udacity.com/course/ai-engineering-with-claude--nd7426",
+   "kind": "Supplementary commercial course",
+   "weeks": [5, 6, 7, 22, 25],
+   "priority": "P0",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC002": {
+   "title": "Google Agentic AI Engineer",
+   "url": "https://www.udacity.com/course/google-agentic-ai-engineer--nd906",
+   "kind": "Supplementary commercial course",
+   "weeks": [5, 6, 19, 45],
+   "priority": "P0",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC003": {
+   "title": "AI Ops Engineer",
+   "url": "https://www.udacity.com/course/ai-ops-engineer-nanodegree--nd907",
+   "kind": "Supplementary commercial course",
+   "weeks": [14, 16, 17, 19, 22, 25],
+   "priority": "P0",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC004": {
+   "title": "Generative AI",
+   "url": "https://www.udacity.com/course/generative-ai--nd608",
+   "kind": "Supplementary commercial course",
+   "weeks": [1, 3, 4, 11, 12],
+   "priority": "P0",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC005": {
+   "title": "Agentic AI Nanodegree",
+   "url": "https://www.udacity.com/course/agentic-ai--nd900",
+   "kind": "Supplementary commercial course",
+   "weeks": [5, 6, 7, 8],
+   "priority": "P0",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC006": {
+   "title": "Agentic AI Engineer with LangChain and LangGraph",
+   "url": "https://www.udacity.com/course/agentic-ai-engineer-with-langchain-and-langgraph--nd901",
+   "kind": "Supplementary commercial course",
+   "weeks": [8, 24, 45],
+   "priority": "P1",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC007": {
+   "title": "Computer Vision",
+   "url": "https://www.udacity.com/course/computer-vision-nanodegree--nd891",
+   "kind": "Supplementary commercial course",
+   "weeks": [4, 27, 28, 29, 30],
+   "priority": "P1",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC008": {
+   "title": "AWS Machine Learning Engineer",
+   "url": "https://www.udacity.com/course/aws-machine-learning-engineer-nanodegree--nd189",
+   "kind": "Supplementary commercial course",
+   "weeks": [20, 41, 42],
+   "priority": "P1",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC009": {
+   "title": "Machine Learning DevOps Engineer",
+   "url": "https://www.udacity.com/course/machine-learning-dev-ops-engineer-nanodegree--nd0821",
+   "kind": "Supplementary commercial course",
+   "weeks": [16, 22, 25, 42],
+   "priority": "P1",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC010": {
+   "title": "Deep Reinforcement Learning",
+   "url": "https://www.udacity.com/course-collection/machine-learning-and-deployment",
+   "kind": "Supplementary commercial course",
+   "weeks": [9, 10, 13, 35, 37],
+   "priority": "P1",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC011": {
+   "title": "Data Engineering with AWS",
+   "url": "https://www.udacity.com/catalog",
+   "kind": "Supplementary commercial course",
+   "weeks": [2, 20, 64],
+   "priority": "P1",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC012": {
+   "title": "Microsoft Agentic AI",
+   "url": "https://www.udacity.com/course/microsoft-agentic-ai--nd904",
+   "kind": "Supplementary commercial course",
+   "weeks": [45, 70],
+   "priority": "P2",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC013": {
+   "title": "Azure Generative AI Engineer",
+   "url": "https://www.udacity.com/course/azure-generative-ai-engineer--nd444",
+   "kind": "Supplementary commercial course",
+   "weeks": [70],
+   "priority": "P2",
+   "access": "Commercial course; purchasing is not mandatory"
+  },
+  "UDC014": {
+   "title": "Cloud DevOps Engineer",
+   "url": "https://www.udacity.com/course/cloud-dev-ops-nanodegree--nd9991",
+   "kind": "Supplementary commercial course",
+   "weeks": [42, 69, 70],
+   "priority": "P2",
+   "access": "Commercial course; purchasing is not mandatory"
   }
  },
  "projects": [
